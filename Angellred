@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather Destructuring</title>
+</head>
+<body>
+  <script>
+    const fakeData = {
+      location: { name: "Manila" },
+      temp: 30,
+      condition: "Partly Cloudy",
+    };
+
+    const {
+      location: { name },
+      temp,
+      condition,
+    } = fakeData;
+
+    console.log(`Weather in ${name}: ${temp}°C and ${condition}`);
+  </script>
+</body>
+</html>
